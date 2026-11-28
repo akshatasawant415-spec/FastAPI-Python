@@ -1,0 +1,21 @@
+# FastAPI Practice
+
+This folder contains my FastAPI learning exercises and practice programs.
+
+## Topics
+- FastAPI fundamentals
+- Creating API endpoints
+- HTTP methods
+- Path and query parameters
+- Request and response handling
+- Pydantic models
+- Dependency Injection
+- Database connectivity
+
+## Technology
+- Python
+- FastAPI
+- Pydantic
+
+## Objective
+To learn backend development and build REST APIs using Python and FastAPI.
